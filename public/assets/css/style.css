@@ -33,7 +33,6 @@ body{
 }
 .logo{height:60px}
 
-/* navegación: hacemos el nav un flex para empujar Login a la derecha */
 .topbar nav{
   display:flex;
   align-items:center;
@@ -41,14 +40,13 @@ body{
   width:100%;
 }
 .topbar nav a{
-  color:var(--header-text);        /* blanco */
+  color:var(--header-text);        
   text-decoration:none;
-  font-size:1.20rem;               /* un poco más grande */
-  margin:0;                        /* manejado por gap */
+  font-size:1.20rem;               
+  margin:0;                        
 }
 .topbar nav a:hover{color:#4c9cff}
 
-/* mueve el ÚLTIMO enlace (Login) al extremo derecho */
 .topbar nav a:last-child{
   margin-left:auto;
 }
@@ -57,7 +55,7 @@ body{
 .container{max-width:1100px;margin:24px auto;padding:0 16px}
 h1,h2{margin:8px 0 16px;color:var(--table-text);}
 
-/* Botones (puedes mantener tu brand actual) */
+/* Botones */
 .btn,button{
   background:#4c9cff;
   border:none;
@@ -68,13 +66,13 @@ h1,h2{margin:8px 0 16px;color:var(--table-text);}
 }
 .btn:hover,button:hover{filter:brightness(1.1)}
 
-/* TABLAS: celestes */
+/* TABLAS */
 .table{
   width:100%;
   border-collapse:collapse;
-  background:var(--table-bg);       /* celeste claro */
+  background:var(--table-bg);      
   border:1px solid #c7d8f2;
-  color:var(--table-text);          /* azul */
+  color:var(--table-text);          
   border-radius:8px;
   overflow:hidden;
 }
@@ -83,7 +81,7 @@ h1,h2{margin:8px 0 16px;color:var(--table-text);}
   border-bottom:1px solid #cfe0fb;
 }
 .table th{
-  background:var(--table-head);     /* encabezado un poco más fuerte */
+  background:var(--table-head);     
   color:var(--table-text);
   text-align:left;
   font-weight:700;
@@ -131,7 +129,7 @@ input:focus,select:focus,textarea:focus{
 }
 .cards a:hover{border-color:#4c9cff}
 
-/* FOOTER - mismo color que el header */
+/* FOOTER  */
 .footer{
   padding:20px;
   text-align:center;
@@ -141,7 +139,7 @@ input:focus,select:focus,textarea:focus{
 }
 
 /* ===========================
-   PORTADA / HERO SECCIÓN
+   PORTADA
    =========================== */
 .hero {
   display:flex;
@@ -174,7 +172,7 @@ input:focus,select:focus,textarea:focus{
 }
 
 
-/* Base para botones de acción */
+/* Botones de acción */
 .btn-edit,
 .btn-delete {
   display: inline-block;
@@ -189,7 +187,7 @@ input:focus,select:focus,textarea:focus{
   font-size: 0.95rem;
 }
 
-/* Botón EDITAR - Verde */
+/* Botón EDITAR */
 .btn-edit {
   background-color: #16a34a;
 }
@@ -197,7 +195,7 @@ input:focus,select:focus,textarea:focus{
   background-color: #15803d;
 }
 
-/* Botón ELIMINAR - Rojo */
+/* Botón ELIMINAR */
 .btn-delete {
   background-color: #dc2626;
 }
@@ -208,7 +206,7 @@ input:focus,select:focus,textarea:focus{
 /* Espaciado dentro de la tabla */
 .table td .btn-edit,
 .table td .btn-delete {
-  margin-right: 6px;
+  margin-right: 7px;
 }
 
 /* ===========================
@@ -222,7 +220,7 @@ input:focus,select:focus,textarea:focus{
   background: var(--bg);
 }
 
-/* CUADRO CENTRAL - mismo color que el header */
+/* CUADRO */
 .auth-card {
   background: var(--header);
   border: 1px solid #1e293b;
@@ -232,10 +230,10 @@ input:focus,select:focus,textarea:focus{
   max-width: 420px;
   width: 92%;
   text-align: left;
-  color: #ffffff; /* texto blanco dentro del cuadro */
+  color: #ffffff; 
 }
 
-/* Título centrado y blanco */
+/* Título */
 .auth-card h1 {
   text-align: center;
   color: #ffffff;
@@ -243,7 +241,6 @@ input:focus,select:focus,textarea:focus{
   margin-bottom: 22px;
 }
 
-/* Mensajes de alerta dentro del cuadro */
 .auth-card .alert {
   margin-bottom: 16px;
 }
@@ -256,7 +253,6 @@ input:focus,select:focus,textarea:focus{
   display: block;
 }
 
-/* Campos de texto blancos */
 .auth-card input {
   width: 100%;
   padding: 10px;
