@@ -1,0 +1,11 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /envios_mc/public/
+
+# Usa archivos reales si existen
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# En otro caso, pasa todo a index.php
+RewriteRule ^ index.php [L]
